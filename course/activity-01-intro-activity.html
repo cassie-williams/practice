@@ -19,6 +19,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+</style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
 hasWebworkReps: false,
@@ -108,10 +111,27 @@ eBookConfig.runestone_version = '8.4.6';
 <label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
 </fieldset>
 <div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="activities-2.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="activities.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="handouts.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
-</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N}
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(    \newcommand{\abs}[1]{\left\vert#1\right\vert}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\R}{\mathbb R}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\Q}{\mathbb Q}
-\newcommand{\R}{\mathbb R}
+\newcommand{\To}{\rightarrow}
+\newcommand{\display}[1]{\begin{displaystyle}#1\end{displaystyle}}
+\newcommand{\TorF}{\hspace{.1in} \textbf{T} \hspace{.1in} \textbf{F}  \hspace{.1in}}
+\newcommand{\dlim}[3]{\display{\lim_{#1\to\: #2} \: #3}}
+\newcommand{\dd}[1]{\frac{d}{d#1}}
+\newcommand{\dint}{\display{\int}}
+\newcommand{\dsum}{\display{\sum}}
+\newcommand{\boxit}[1]{\begin{mdframed}[linewidth=1,innerleftmargin=20,innerrightmargin=20,innertopmargin=20,innerbottommargin=15] #1 \end{mdframed}}
+\newcommand{\fillinbox}[2]{\boxed{\begin{minipage}{#1}\hfill\vspace{#2}\end{minipage}}}
+\renewcommand{\u}{\vec{u}}
+\renewcommand{\v}{\vec{v}}
+\newcommand{\w}{\vec{w}}
+\renewcommand{\i}{\mathbf{i}}
+\renewcommand{\j}{\mathbf{j}}
+\renewcommand{\k}{\mathbf{k}}
+\DeclareMathOperator{\Span}{span}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
@@ -206,6 +226,7 @@ eBookConfig.runestone_version = '8.4.6';
 <option value="andika">Andika</option></select>
 </div>
 </div>
+<div class="ptx-print-options-group hide-solutions-options"><div class="hide-option"><label for="hide-hint-checkbox"><input type="checkbox" id="hide-hint-checkbox"><span>Hide hints</span></label></div></div>
 <div class="ptx-print-options-group header-footer-options">
 <div class="header-option">
 <span class="title">Print headers</span><label><input type="checkbox" id="print-first-page-header-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-header-checkbox" checked><span>Running</span></label>
@@ -226,10 +247,76 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="activity-01-intro-activity-2-1">This is the introduction to the activity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
 <article class="exercise exercise-like" id="activity-01-intro-activity-3"><h2 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
-<div class="para" id="activity-01-intro-activity-3-1-1">This is the first exercise.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="activity-01-intro-activity-3-1-1">Solve each system of equations using matrices and row operations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="activity-01-intro-activity-3-1-2">
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="activity-01-intro-activity-3-1-2-1">
+<li id="activity-01-intro-activity-3-1-2-1-1">
+<div class="para" id="activity-01-intro-activity-3-1-2-1-1-1">
+<span class="process-math">\(\displaystyle \left\{ \begin{array}{rrrrrrrrr}2a&amp;+&amp;2b&amp;+&amp;c&amp;+&amp;3d&amp;=&amp;3 \\ -2a&amp;-&amp;2b&amp;+&amp;5c&amp;+&amp;3d&amp;=&amp;-9 \\ 3a&amp;+&amp;3b&amp;-&amp;2c&amp;+&amp;d&amp;=&amp;8 \\\end{array}\right.\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-3-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#activity-01-intro-activity-3-1-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="activity-01-intro-activity-3-1-2-1-2">
+<div class="para" id="activity-01-intro-activity-3-1-2-1-2-1">
+<span class="process-math">\(\displaystyle \left\{ \begin{array}{rrrrrrrrr}x_1&amp;+&amp;x_2&amp;-&amp;x_3&amp;+&amp;x_4&amp;=&amp;1 \\ 2x_1&amp;+&amp;3x_2&amp;+&amp;x_3&amp;&amp;&amp;=&amp;4 \\ 3x_1&amp;+&amp;5x_2&amp;+&amp;3x_3&amp;-&amp;x_4&amp;=&amp;5 \\\end{array}\right.\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-3-1-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#activity-01-intro-activity-3-1-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="workspace" data-space="2in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 1"><a tabindex="-1" href="#activity-01-intro-activity-3" title="Copy heading and permalink for Worksheet Exercise 1" aria-label="Copy heading and permalink for Worksheet Exercise 1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="activity-01-intro-activity-4"><h2 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="introduction" id="activity-01-intro-activity-4-1">
+<div class="para" id="activity-01-intro-activity-4-1-1">Determine if the set is linearly independent or linearly dependent by setting up and row-reducing an augmented matrix, and then interpreting the solution using the definitions of LI and LD. (Note: These are problems 1, 2, and 4 from the LI/LD practice sheet!)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activity-01-intro-activity-4-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activity-01-intro-activity-4-2-1-1">
+<span class="process-math">\(\set{\begin{bmatrix}-2\\0.9\\1.4\end{bmatrix}, \begin{bmatrix}3 \\ -1.35 \\ -2.1\end{bmatrix}}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space=".5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.a"><a tabindex="-1" href="#activity-01-intro-activity-4-2" title="Copy heading and permalink for Task 2.a" aria-label="Copy heading and permalink for Task 2.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activity-01-intro-activity-4-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activity-01-intro-activity-4-3-1-1">
+<span class="process-math">\(\set{\begin{bmatrix}-2\\0.9\\1.4\end{bmatrix}, \begin{bmatrix}3 \\ 1.35 \\ -2.1\end{bmatrix}}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space=".5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.b"><a tabindex="-1" href="#activity-01-intro-activity-4-3" title="Copy heading and permalink for Task 2.b" aria-label="Copy heading and permalink for Task 2.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activity-01-intro-activity-4-4"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activity-01-intro-activity-4-4-1-1">
+<span class="process-math">\(\set{\begin{bmatrix}4\\2\end{bmatrix}, \begin{bmatrix}5 \\-1\end{bmatrix}, \begin{bmatrix}3 \\6\end{bmatrix}}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space=".5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.c"><a tabindex="-1" href="#activity-01-intro-activity-4-4" title="Copy heading and permalink for Task 2.c" aria-label="Copy heading and permalink for Task 2.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 2"><a tabindex="-1" href="#activity-01-intro-activity-4" title="Copy heading and permalink for Worksheet Exercise 2" aria-label="Copy heading and permalink for Worksheet Exercise 2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="activity-01-intro-activity-5"><h2 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical" id="activity-01-intro-activity-5-1-1">
+<div class="para">
+<em class="alert">Without</em> setting up or row-reducing a matrix, determine how many solutions this system of equations has.</div>
+<div class="displaymath process-math" id="activity-01-intro-activity-5-1-1-2">
+\begin{equation*}
+\left\{ \begin{array}{rrrrrrr}2x&amp;+&amp;3y&amp;-&amp;z&amp;=&amp;0 \\ 9x&amp;-&amp;y&amp;+&amp;11z&amp;=&amp;0 \\\end{array}\right.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activity-01-intro-activity-5-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="activity-01-intro-activity-5-2-1">What was that theorem we wrote down at the end of last class?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-01-intro-activity-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 3.1"><a tabindex="-1" href="#activity-01-intro-activity-5-2" title="Copy heading and permalink for Hint 3.1" aria-label="Copy heading and permalink for Hint 3.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 3"><a tabindex="-1" href="#activity-01-intro-activity-5" title="Copy heading and permalink for Worksheet Exercise 3" aria-label="Copy heading and permalink for Worksheet Exercise 3">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Worksheet: Introduction Activity"><a tabindex="-1" href="#activity-01-intro-activity" title="Copy heading and permalink for Worksheet: Introduction Activity" aria-label="Copy heading and permalink for Worksheet: Introduction Activity">🔗</a></div>
 </section>
 </div>

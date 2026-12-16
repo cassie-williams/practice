@@ -43,7 +43,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Introduction Activity",
-  "body": " Introduction Activity    This is the introduction to the activity.      This is the first exercise.    "
+  "body": " Introduction Activity    This is the introduction to the activity.      Solve each system of equations using matrices and row operations.                    Determine if the set is linearly independent or linearly dependent by setting up and row-reducing an augmented matrix, and then interpreting the solution using the definitions of LI and LD. (Note: These are problems 1, 2, and 4 from the LI\/LD practice sheet!)                            Without setting up or row-reducing a matrix, determine how many solutions this system of equations has.     What was that theorem we wrote down at the end of last class?    "
 },
 {
   "id": "activity-01-intro-activity-3",
@@ -52,7 +52,25 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  This is the first exercise.   "
+  "body": "  Solve each system of equations using matrices and row operations.                 "
+},
+{
+  "id": "activity-01-intro-activity-4",
+  "level": "2",
+  "url": "activity-01-intro-activity.html#activity-01-intro-activity-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Determine if the set is linearly independent or linearly dependent by setting up and row-reducing an augmented matrix, and then interpreting the solution using the definitions of LI and LD. (Note: These are problems 1, 2, and 4 from the LI\/LD practice sheet!)                        "
+},
+{
+  "id": "activity-01-intro-activity-5",
+  "level": "2",
+  "url": "activity-01-intro-activity.html#activity-01-intro-activity-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "   Without setting up or row-reducing a matrix, determine how many solutions this system of equations has.     What was that theorem we wrote down at the end of last class?   "
 },
 {
   "id": "handouts",
