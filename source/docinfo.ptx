@@ -11,10 +11,28 @@
   <!-- to define these semantically, so that the macro relates to what-->
   <!-- it defines. -->
   <macros>
-    \newcommand{\N}{\mathbb N}
-    \newcommand{\Z}{\mathbb Z}
-    \newcommand{\Q}{\mathbb Q}
-    \newcommand{\R}{\mathbb R}
+    \newcommand{\abs}[1]{\left\vert#1\right\vert}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\To}{\rightarrow}
+\newcommand{\display}[1]{\begin{displaystyle}#1\end{displaystyle}}
+\newcommand{\TorF}{\hspace{.1in} \textbf{T} \hspace{.1in} \textbf{F}  \hspace{.1in}}
+\newcommand{\dlim}[3]{\display{\lim_{#1\to\: #2} \: #3}}
+\newcommand{\dd}[1]{\frac{d}{d#1}}
+%\newcommand{\dint}[3]{\display{\int_{#1}^{#2} #3}}
+\newcommand{\dint}{\display{\int}}
+\newcommand{\dsum}{\display{\sum}}
+\newcommand{\boxit}[1]{\begin{mdframed}[linewidth=1,innerleftmargin=20,innerrightmargin=20,innertopmargin=20,innerbottommargin=15] #1 \end{mdframed}}
+\newcommand{\fillinbox}[2]{\boxed{\begin{minipage}{#1}\hfill\vspace{#2}\end{minipage}}}
+\renewcommand{\u}{\vec{u}}
+\renewcommand{\v}{\vec{v}}
+\newcommand{\w}{\vec{w}}
+\renewcommand{\i}{\mathbf{i}}
+\renewcommand{\j}{\mathbf{j}}
+\renewcommand{\k}{\mathbf{k}}
+\DeclareMathOperator{\Span}{span}
   </macros>
 
   <!-- If you put any latex-image elements you can include preambles -->
